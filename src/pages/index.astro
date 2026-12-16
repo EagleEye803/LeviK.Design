@@ -5,7 +5,7 @@ import '../style.css';
 
 //Images
 //import myImage from "../images/Force Impulse.jpg";
-import ForceImpulse from "../images/Force Impulse.JPG";
+//import ForceImpulse from "../images/Force Impulse.JPG";
 ---
 
 <html lang="en">
@@ -16,17 +16,17 @@ import ForceImpulse from "../images/Force Impulse.JPG";
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Levi K Design</title>
 </head>
 <body>
     <header>
         <nav>
             <ul>
                 <li><a href="index.html">Levi K Design</a></li>
-                <li><a href="https://www.instagram.com/levik.invent/">Instagram</a></li>
-                <li><a href="https://www.linkedin.com/in/levi-kennedy-a817991b5/">LinkedIn</a></li>
-                <li><a href="#my-work">My Work</a></li>
-                <li><a href="index.html">Contact Me</a></li>
+                <li class="hover-underline"><a href="https://www.instagram.com/levik.invent/">Instagram</a></li>
+                <li class="hover-underline"><a href="https://www.linkedin.com/in/levi-kennedy-a817991b5/">LinkedIn</a></li>
+                <li class="hover-underline"><a href="#my-work">My Work</a></li>
+                <li class="hover-underline"><a href="index.html">Contact Me</a></li>
             </ul>
         </nav>
 
@@ -35,23 +35,18 @@ import ForceImpulse from "../images/Force Impulse.JPG";
             <!--<img height="300px" width="400px" src="src/images/Force Impulse.JPG">-->
             <!--<Image src={myImage} alt="MG Force Impulse Gundam" width=400 height=300 /> -->
             <center>
-                 <Picture 
-                src={ForceImpulse} 
-                formats={['avif', 'webp']} 
-                alt="MG Force Impulse Gundam" 
-                width={300}
-                />
+                 <img src="\src\images\ForceImpulse.jpg" alt="MG Force Impulse Gundam" class="center-picture"/>
             </center>
 
             <center>
                 <!--HOVER ANIMATION-->
-                <div class="hover-underline">Look! A hover animation!</div>
+                <div style="font-size: 1.5rem;" class="hover-underline">Look! A hover animation!</div>
             </center>
 
             <!--MAIN BODY TEXT-->
             <div class="text-container">
                 <h1>What's up gang</h1>
-                <p>This is all just a <strong>work in progress</strong> so bear with me as I make it all up :p</p>
+                <p>This is all just a <strong>work in progress,</strong> so bear with me as I make it all up :p</p>
                 <a href="https://www.instagram.com/levik.invent/" class="cta-button">Follow me on Insta!<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></a>
                 <a href="#my-work" class="cta-button secondary">See my work!</a>
             </div>

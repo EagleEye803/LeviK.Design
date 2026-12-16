@@ -45,9 +45,9 @@ nav ul {
     display: flex;
     align-items: center;
     list-style-type: none;
-    gap: 1em;
-    font-size: x-small;
-    margin: 1em 1em 1em 1em;
+    gap: 2em;
+    font-size: small;
+    margin: 1em 2em 1em 2em;
 }
 
 nav li:first-child {
@@ -55,6 +55,7 @@ nav li:first-child {
     font-family: 'ITC Avant Garde Pro Md', Rubik, sans-serif;
     font-weight: bold;
     font-size: large;
+    transform-origin: left;
 }
 
 nav a {
@@ -62,8 +63,14 @@ nav a {
     color: var(--text-color);
 }
 
-nav a:hover {
-    text-decoration: underline;
+nav li {
+    transform: scale(1);
+    transition: transform 0.3s ease-out;
+}
+
+nav li:hover {
+    transform: scale(1.1);
+    transition: transform 0.2s ease-out;
 }
 
 header, section {
@@ -75,30 +82,30 @@ header, section {
 }
 
 .hover-underline {
-  font-size: 1.5em;
   color: var(--text-color);
   position: relative;
   display: inline-block;
-  margin-top: 1em;
-  width: 15em;
 }
 
-.hover-underline::after,
-.hover-underline::before {
+.hover-underline::after {
   content: '';
   position: absolute;
   width: 100%;
   height: 2px;
   background: linear-gradient(to right, var(--secondary-accent), var(--primary-accent));
-  bottom: -5px;
+  bottom: -2px;
   left: 0;
   transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 0.4s ease-out;
+  transform-origin: right;
+  transition: transform 0.2s ease-out;
 }
 
-
-.hover-underline:hover::after,
-.hover-underline:hover::before {
+.hover-underline:hover::after {
   transform: scaleX(1);
+  transform-origin: left;
+  transition: transform 0.1s ease-in;
+}
+
+.center-picture {
+    max-width:50%
 }
